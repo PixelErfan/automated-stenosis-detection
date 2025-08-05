@@ -1,0 +1,6 @@
+numpy>=1.22
+scikit-image>=0.19
+matplotlib>=3.5
+opencv-python>=4.6
+jupyterlab>=3.0
+ipython>=8.0
